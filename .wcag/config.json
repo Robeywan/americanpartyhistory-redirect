@@ -1,0 +1,7 @@
+{
+  "root": ".",
+  "sampleLimit": 8,
+  "redirect": true,
+  "probes": [],
+  "paths": []
+}
